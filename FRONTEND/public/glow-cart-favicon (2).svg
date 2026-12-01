@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>Glow Cart beauty favicon</title>
+  <rect width="128" height="128" rx="22" fill="#ffffff"/>
+  <g fill="none" stroke="#8b6a55" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="5.2" d="M48 15 C39 23 33 34 34 45 C35 57 43 66 43 77 C43 91 52 103 66 111 C58 100 58 91 64 82 C72 70 81 63 84 49 C88 32 79 18 69 13"/>
+    <path stroke-width="4.5" d="M57 14 C47 28 44 38 48 48 C52 59 62 63 61 75 C60 86 51 93 52 101"/>
+    <path stroke-width="4.5" d="M69 17 C62 30 60 40 65 48 C70 57 79 57 78 67 C77 78 66 88 65 99"/>
+    <path stroke-width="4.2" d="M80 26 C86 34 86 43 82 51 C78 59 70 65 70 73"/>
+    <path stroke-width="3.2" d="M81 48 C88 47 94 43 98 37 C98 45 94 52 88 56"/>
+    <path stroke-width="3.2" d="M83 57 C91 59 96 55 100 51 C98 61 91 67 82 68"/>
+    <path stroke-width="3.2" d="M70 72 C79 79 86 85 91 94 C81 91 73 86 67 80"/>
+    <path stroke-width="3.2" d="M53 93 C57 102 66 108 78 111 C67 114 54 109 47 101"/>
+    <path stroke-width="2.4" d="M26 31 C22 36 21 41 23 46 C27 41 29 36 26 31 Z"/>
+    <path stroke-width="2.4" d="M36 17 C32 20 31 24 33 28 C37 25 39 21 36 17 Z"/>
+  </g>
+</svg>

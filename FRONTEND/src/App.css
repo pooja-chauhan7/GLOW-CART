@@ -1,0 +1,350 @@
+.register-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.left-section {
+  width: 50%;
+  background-color: pink;
+}
+
+.right-section {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+
+ .right-section input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.right-section form {
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.right-section button {
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background-color: #111;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+.right-section h2 {
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+.left-section {
+  width: 50%;
+  background-color: #f8e8ed;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.left-section h1 {
+  font-size: 50px;
+  letter-spacing: 4px;
+  margin: 0;
+}
+.left-section p {
+  font-size: 16px;
+  margin-top: 15px;
+}
+.login-text {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.login-text span {
+  font-weight: bold;
+  cursor: pointer;
+}
+.login-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.login-left {
+  width: 50%;
+  background-color: #f8e8ed;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-right {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-right form {
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login-right input {
+  width: 100%;
+  padding: 14px;
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.login-right button {
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #111;
+  color: white;
+  cursor: pointer;
+}
+.left-section {
+  width: 50%;
+  background-color: #f8e8ed;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.left-section h1 {
+  font-size: 50px;
+  letter-spacing: 4px;
+  margin: 0;
+}
+.left-section p {
+  font-size: 16px;
+  margin-top: 15px;
+}
+.left-section {
+  width: 50%;
+  background-color: #f8e8ed;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.left-section h1 {
+  font-size: 50px;
+  letter-spacing: 4px;
+  margin: 0;
+}
+.left-section p { 
+  font-size: 16px;
+  margin-top: 15px;
+} 
+.splash-screen {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f8e8ed;
+}
+.splash-screen h1 {
+  font-size: 50px;
+  letter-spacing: 4px;
+  margin: 0;
+}
+.splash-screen p {
+  font-size: 16px;
+  margin-top: 15px;
+}
+.left-section {
+  width: 50%;
+  background-color: #f8e8ed;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+} 
+.left-section h1 {
+  font-size: 50px;
+  letter-spacing: 4px;
+  margin: 0;
+}
+.left-section p {
+  font-size: 16px;
+  margin-top: 15px;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #f8e8ed;
+}
+.forgot-password-link {
+  margin-top: 10px;
+  font-size: 14px;
+}
+.forgot-password-link a {
+  color: #111;
+  text-decoration: none;
+  font-weight: bold;
+}
+.forgot-password-link a:hover {
+  text-decoration: underline;
+}
+.forgot-password-container {
+  display: flex;
+  min-height: 100vh;
+}
+.forgot-password-left {
+  width: 50%;
+  background-color: #f8e8ed;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.forgot-password-right {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.forgot-password-right form {
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.forgot-password-right input {
+  width: 100%;
+  padding: 14px;
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+.forgot-password-right button {
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #111;
+  color: white;
+  cursor: pointer;
+}
+.forgot-password-container {
+  display: flex;
+  min-height: 100vh;
+}
+.forgot-password-left {
+  width: 50%;
+  background-color: #f8e8ed;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.forgot-password-right {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.forgot-password-right form {
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.forgot-password-right input {
+  width: 100%;
+  padding: 14px;
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+.forgot-password-right button {
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #111;
+  color: white;
+  cursor: pointer;
+}
+.forgot-password-left h1 {
+  font-size: 50px;
+  letter-spacing: 4px;
+  margin: 0;
+}
+.forgot-password-left p {
+  font-size: 16px;
+  margin-top: 15px;
+}
+.forgot-password-link {
+  margin-top: 10px;
+  font-size: 14px;
+}
+.forgot-password-link a {
+  color: #111;
+  text-decoration: none;
+  font-weight: bold;
+}
+.forgot-password-link a:hover {
+  text-decoration: underline;
+}
+.forgot-password-container {
+  display: flex;
+  min-height: 100vh;
+}
+.forgot-password-left {
+  width: 50%;
+  background-color: #f8e8ed;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.forgot-password-right {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.forgot-password-right form {
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.footer {
+  background-color: #f8e8ed;
+  padding: 20px;
+  text-align: center;
+}
+.footer p {
+  margin: 0;
+  font-size: 14px;
+}
+.footer a {
+  color: #111;
+  text-decoration: none;
+  font-weight: bold;
+}
+.footer a:hover {
+  text-decoration: underline;
+}
+
