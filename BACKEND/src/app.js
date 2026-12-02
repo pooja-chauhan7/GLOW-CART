@@ -21,13 +21,21 @@ import reviewRoutes from "./routes/reviewRoutes.js";
 const app = express();
 
 // CORS
-app.use(
-  cors({
-    origin: "http://localhost:5173",
-    credentials: true,
-  })
-);
+const allowedOrigins = [
+  "http://localhost:5173",
+  "https://glow-cart-frontend.onrender.com",
+];
 
+app.use(cors({
+  origin: (origin, callback) => {
+    if (!origin || allowedOrigins.includes(origin)) {
+      callback(null, true);
+    } else {
+      callback(new Error("Not allowed by CORS"));
+    }
+  },
+  credentials: true,
+}));
 // STRIPE WEBHOOK - Must be before express.json()
 app.post(
   "/api/payments/webhook",
