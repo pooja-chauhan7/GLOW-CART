@@ -68,9 +68,10 @@ function Hero() {
         if (active && Array.isArray(data.images)) {
           setImages(data.images);
         }
-      } catch (error) {
-        console.error("Banner images error:", error);
-      }
+   } catch (error) {
+  console.error("Banner images error:", error);
+  console.log("API URL:", API_URL);
+}
     };
 
     fetchImages();
